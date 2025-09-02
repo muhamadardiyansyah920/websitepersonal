@@ -1,0 +1,9 @@
+body{
+    background-color: aqua;
+}
+
+h1{
+    color: darkcyan;
+    size: 20px;
+    position: fixed;
+}
